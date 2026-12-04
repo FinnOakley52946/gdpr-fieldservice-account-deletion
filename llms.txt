@@ -1,0 +1,19 @@
+# gdpr-fieldservice-account-deletion
+
+> Python account deletion workflow with session and credential revocation for field service.
+
+## What this repository proves
+
+User outcome: A typed deletion boundary that closes sessions and the account credential before local erasure.
+Use case: field-service account deletion
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `InfraiClient(api_key)`
+
+Infrai capabilities used: auth.session.list_for_user, auth.session.revoke, account.keys.revoke
+Runnable entry points: see README.md
+Verification sources: `tests/test_account_deletion.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
